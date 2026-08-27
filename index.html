@@ -24,8 +24,12 @@
     </header>
     <section>
       <h2>What is about to hit the trash?</h2>
-      <p class="hint">Pick the fruit. Then tap how far gone it is. Soft and bruised is the point.</p>
+      <p class="hint">Pick the fruit. Then tap how far gone it is. Soft and bruised is the point. Not on the grid? Type it.</p>
       <div id="fruits" class="grid"></div>
+      <form id="custom" class="custom">
+        <input id="custom-name" type="text" maxlength="28" placeholder="weird fruit not listed — guava, persimmon, loquat…" autocomplete="off" />
+        <button type="submit">Add to bowl</button>
+      </form>
     </section>
     <section>
       <h2>What else is in the kitchen?</h2>
@@ -48,7 +52,7 @@
       <div id="out" class="results"><p class="empty">Nothing mixed yet. Load the bowl.</p></div>
     </section>
     <footer class="site">
-      <div>LAST CALL v1 · old fruit drink mixer</div>
+      <div>LAST CALL v1.1 · old fruit drink mixer</div>
       <div>Inventory stays on this phone.</div>
     </footer>
   </div>
