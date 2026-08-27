@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>LAST CALL — the old fruit mixer</title>
+  <meta name="description" content="Turn fruit you were about to throw away into drinks. Smoothies, shrubs, mocktails, cocktails." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="kicker">salvage bar · overripe chemistry · no waste</div>
+      <h1>LAST<br><em>CALL</em></h1>
+      <p class="lede">The old fruit mixer. Tap what is dying in the bowl. Get drinks that use the bruise, the brown, the soft, the too-sweet. Mold still goes in the bin.</p>
+      <div class="row">
+        <span class="pill">phone-first</span>
+        <span class="pill">local only · no account</span>
+        <span class="pill">smoothie · shrub · cocktail</span>
+      </div>
+    </header>
+    <section>
+      <h2>What is about to hit the trash?</h2>
+      <p class="hint">Pick the fruit. Then tap how far gone it is. Soft and bruised is the point.</p>
+      <div id="fruits" class="grid"></div>
+    </section>
+    <section>
+      <h2>What else is in the kitchen?</h2>
+      <p class="hint">Optional. Recipes adapt. Ice is assumed if you want frozen.</p>
+      <div id="pantry" class="pantry"></div>
+    </section>
+    <section>
+      <h2>What kind of drink?</h2>
+      <div id="modes" class="modes"></div>
+    </section>
+    <div class="warn">
+      Compost, do not drink: fuzzy mold, black rotten cores, leaking fermented slime, fruit that smells like nail polish or wet cardboard, or anything you would not put in a kid’s mouth raw. Brown banana and soft peach are fine. Green fuzz is not a flavor.
+    </div>
+    <div class="actions">
+      <button class="go" id="mix" disabled>Mix the dying fruit</button>
+      <button class="ghost" id="clear">Clear bowl</button>
+    </div>
+    <section>
+      <h2>Last drinks</h2>
+      <div id="out" class="results"><p class="empty">Nothing mixed yet. Load the bowl.</p></div>
+    </section>
+    <footer class="site">
+      <div>LAST CALL v1 · old fruit drink mixer</div>
+      <div>Inventory stays on this phone.</div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
